@@ -1,0 +1,8 @@
+feedparser==6.0.12
+beautifulsoup4==4.14.2
+transformers==4.57.6
+torch==2.5.1
+streamlit==1.56.0
+plotly==6.7.0
+pandas==2.3.3
+requests==2.32.5
